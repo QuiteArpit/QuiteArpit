@@ -31,15 +31,15 @@
 
 **🐱 My GitHub Data** 
 
-> 📦 198.9 kB Used in GitHub's Storage 
+> 📦 199.8 kB Used in GitHub's Storage 
  > 
-> 🏆 72 Contributions in the Year 2026
+> 🏆 83 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
 > 📜 12 Public Repositories 
  > 
-> 🔑 11 Private Repositories 
+> 🔑 12 Private Repositories 
  > 
 📊 **This Week I Spent My Time On** 
 
@@ -47,20 +47,22 @@
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-HTML                     26 mins             ██████████████████░░░░░░░   73.85 % 
-Markdown                 8 mins              ██████░░░░░░░░░░░░░░░░░░░   23.51 % 
-Other                    0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   02.64 % 
+HTML                     26 mins             ███████░░░░░░░░░░░░░░░░░░   29.98 % 
+Markdown                 22 mins             ██████░░░░░░░░░░░░░░░░░░░   25.34 % 
+Bash                     13 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.84 % 
+JSON                     10 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.45 % 
+JavaScript               7 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.34 % 
 
 🔥 Editors: 
-VS Code                  35 mins             ████████████████████████░   96.35 % 
-Antigravity Desktop      1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   03.65 % 
+VS Code                  1 hr 28 mins        █████████████████████████   98.49 % 
+Antigravity Desktop      1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.51 % 
 
 🐱‍💻 Projects: 
-antigravity-linux        28 mins             ████████████████████░░░░░   80.49 % 
-FeeLedger                6 mins              █████░░░░░░░░░░░░░░░░░░░░   19.51 % 
+FeeLedger                59 mins             █████████████████░░░░░░░░   67.43 % 
+antigravity-linux        28 mins             ████████░░░░░░░░░░░░░░░░░   32.57 % 
 
 💻 Operating System: 
-Linux                    35 mins             █████████████████████████   100.00 % 
+Linux                    1 hr 28 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -70,7 +72,7 @@ No AI Coding Activity Tracked This Week
 ```
 
 
- Last Updated on 30/11/2026 UTC
+ Last Updated on 01/12/2026 UTC
 <!--END_SECTION:waka-->
 
 </div>
