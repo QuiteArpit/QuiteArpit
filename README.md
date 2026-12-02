@@ -25,15 +25,15 @@
 <div align="left">
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-129%20hrs%2042%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-130%20hrs%2035%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-17%20hrs%2018%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 199.8 kB Used in GitHub's Storage 
+> 📦 199.9 kB Used in GitHub's Storage 
  > 
-> 🏆 83 Contributions in the Year 2026
+> 🏆 94 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -47,22 +47,21 @@
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-HTML                     26 mins             ███████░░░░░░░░░░░░░░░░░░   29.98 % 
-Markdown                 22 mins             ██████░░░░░░░░░░░░░░░░░░░   25.34 % 
-Bash                     13 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.84 % 
-JSON                     10 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.45 % 
-JavaScript               7 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.34 % 
+Bash                     13 mins             ███████░░░░░░░░░░░░░░░░░░   26.14 % 
+Markdown                 13 mins             ███████░░░░░░░░░░░░░░░░░░   26.12 % 
+JSON                     10 mins             █████░░░░░░░░░░░░░░░░░░░░   20.55 % 
+JavaScript               8 mins              ████░░░░░░░░░░░░░░░░░░░░░   15.50 % 
+Git Config               6 mins              ███░░░░░░░░░░░░░░░░░░░░░░   11.38 % 
 
 🔥 Editors: 
-VS Code                  1 hr 28 mins        █████████████████████████   98.49 % 
-Antigravity Desktop      1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.51 % 
+VS Code                  53 mins             ████████████████████████░   97.54 % 
+Antigravity Desktop      1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.46 % 
 
 🐱‍💻 Projects: 
-FeeLedger                59 mins             █████████████████░░░░░░░░   67.43 % 
-antigravity-linux        28 mins             ████████░░░░░░░░░░░░░░░░░   32.57 % 
+FeeLedger                53 mins             █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    1 hr 28 mins        █████████████████████████   100.00 % 
+Linux                    53 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -72,7 +71,7 @@ No AI Coding Activity Tracked This Week
 ```
 
 
- Last Updated on 01/12/2026 UTC
+ Last Updated on 02/12/2026 UTC
 <!--END_SECTION:waka-->
 
 </div>
