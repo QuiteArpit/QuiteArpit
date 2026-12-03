@@ -25,7 +25,7 @@
 <div align="left">
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-130%20hrs%2035%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-130%20hrs%2036%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-17%20hrs%2018%20mins-blue?style=flat)
 
@@ -47,21 +47,21 @@
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Bash                     13 mins             ███████░░░░░░░░░░░░░░░░░░   26.14 % 
-Markdown                 13 mins             ███████░░░░░░░░░░░░░░░░░░   26.12 % 
-JSON                     10 mins             █████░░░░░░░░░░░░░░░░░░░░   20.55 % 
-JavaScript               8 mins              ████░░░░░░░░░░░░░░░░░░░░░   15.50 % 
-Git Config               6 mins              ███░░░░░░░░░░░░░░░░░░░░░░   11.38 % 
+JavaScript               50 mins             █████████████░░░░░░░░░░░░   52.55 % 
+Bash                     14 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.79 % 
+Markdown                 13 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.62 % 
+JSON                     10 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.50 % 
+Git Config               6 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.37 % 
 
 🔥 Editors: 
-VS Code                  53 mins             ████████████████████████░   97.54 % 
-Antigravity Desktop      1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.46 % 
+VS Code                  1 hr 35 mins        █████████████████████████   98.61 % 
+Antigravity Desktop      1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.39 % 
 
 🐱‍💻 Projects: 
-FeeLedger                53 mins             █████████████████████████   100.00 % 
+FeeLedger                1 hr 35 mins        █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    53 mins             █████████████████████████   100.00 % 
+Linux                    1 hr 35 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -71,7 +71,7 @@ No AI Coding Activity Tracked This Week
 ```
 
 
- Last Updated on 02/12/2026 UTC
+ Last Updated on 03/12/2026 UTC
 <!--END_SECTION:waka-->
 
 </div>
