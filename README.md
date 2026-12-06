@@ -31,9 +31,9 @@
 
 **🐱 My GitHub Data** 
 
-> 📦 199.9 kB Used in GitHub's Storage 
+> 📦 200.0 kB Used in GitHub's Storage 
  > 
-> 🏆 94 Contributions in the Year 2026
+> 🏆 99 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -47,21 +47,21 @@
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-JavaScript               50 mins             █████████████░░░░░░░░░░░░   52.55 % 
-Bash                     14 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.79 % 
-Markdown                 13 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.62 % 
-JSON                     10 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.50 % 
-Git Config               6 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.37 % 
+JavaScript               58 mins             ██████████████░░░░░░░░░░░   56.25 % 
+Bash                     14 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.64 % 
+Markdown                 13 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.48 % 
+JSON                     10 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.60 % 
+Git Config               6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.87 % 
 
 🔥 Editors: 
-VS Code                  1 hr 35 mins        █████████████████████████   98.61 % 
-Antigravity Desktop      1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.39 % 
+VS Code                  1 hr 43 mins        █████████████████████████   98.71 % 
+Antigravity Desktop      1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.29 % 
 
 🐱‍💻 Projects: 
-FeeLedger                1 hr 35 mins        █████████████████████████   100.00 % 
+FeeLedger                1 hr 43 mins        █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    1 hr 35 mins        █████████████████████████   100.00 % 
+Linux                    1 hr 43 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -71,7 +71,7 @@ No AI Coding Activity Tracked This Week
 ```
 
 
- Last Updated on 05/12/2026 UTC
+ Last Updated on 06/12/2026 UTC
 <!--END_SECTION:waka-->
 
 </div>
