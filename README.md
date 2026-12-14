@@ -47,16 +47,18 @@
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-JavaScript               18 mins             █████████████████████████   100.00 % 
+JavaScript               18 mins             ███████████████████████░░   93.67 % 
+TypeScript               1 min               ██░░░░░░░░░░░░░░░░░░░░░░░   06.33 % 
 
 🔥 Editors: 
-VS Code                  18 mins             █████████████████████████   100.00 % 
+VS Code                  20 mins             █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-FeeLedger                18 mins             █████████████████████████   100.00 % 
+FeeLedger                18 mins             ███████████████████████░░   93.04 % 
+EcoTak                   1 min               ██░░░░░░░░░░░░░░░░░░░░░░░   06.96 % 
 
 💻 Operating System: 
-Linux                    18 mins             █████████████████████████   100.00 % 
+Linux                    20 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -66,7 +68,7 @@ No AI Coding Activity Tracked This Week
 ```
 
 
- Last Updated on 13/12/2026 UTC
+ Last Updated on 14/12/2026 UTC
 <!--END_SECTION:waka-->
 
 </div>
