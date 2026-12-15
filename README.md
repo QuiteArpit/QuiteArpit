@@ -25,7 +25,7 @@
 <div align="left">
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-131%20hrs%2045%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-131%20hrs%2046%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-17%20hrs%2018%20mins-blue?style=flat)
 
@@ -47,18 +47,19 @@
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-JavaScript               18 mins             ███████████████████████░░   93.67 % 
-TypeScript               1 min               ██░░░░░░░░░░░░░░░░░░░░░░░   06.33 % 
+TypeScript               22 mins             ██████████████░░░░░░░░░░░   54.35 % 
+JavaScript               18 mins             ███████████░░░░░░░░░░░░░░   44.68 % 
+Git                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.96 % 
 
 🔥 Editors: 
-VS Code                  20 mins             █████████████████████████   100.00 % 
+VS Code                  42 mins             █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-FeeLedger                18 mins             ███████████████████████░░   93.04 % 
-EcoTak                   1 min               ██░░░░░░░░░░░░░░░░░░░░░░░   06.96 % 
+EcoTak                   23 mins             ██████████████░░░░░░░░░░░   55.62 % 
+FeeLedger                18 mins             ███████████░░░░░░░░░░░░░░   44.38 % 
 
 💻 Operating System: 
-Linux                    20 mins             █████████████████████████   100.00 % 
+Linux                    42 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -68,7 +69,7 @@ No AI Coding Activity Tracked This Week
 ```
 
 
- Last Updated on 14/12/2026 UTC
+ Last Updated on 15/12/2026 UTC
 <!--END_SECTION:waka-->
 
 </div>
