@@ -47,18 +47,16 @@
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-TypeScript               22 mins             ████████████████████████░   97.72 % 
-Git                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.73 % 
-JavaScript               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.54 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-VS Code                  23 mins             █████████████████████████   100.00 % 
+No Activity Tracked This Week
 
 🐱‍💻 Projects: 
-EcoTak                   23 mins             █████████████████████████   100.00 % 
+No Activity Tracked This Week
 
 💻 Operating System: 
-Linux                    23 mins             █████████████████████████   100.00 % 
+No Activity Tracked This Week
 ```
 
 🤖 **AI Coding This Week** 
@@ -68,7 +66,7 @@ No AI Coding Activity Tracked This Week
 ```
 
 
- Last Updated on 20/12/2026 UTC
+ Last Updated on 22/12/2026 UTC
 <!--END_SECTION:waka-->
 
 </div>
