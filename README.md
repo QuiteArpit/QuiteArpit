@@ -31,15 +31,15 @@
 
 **🐱 My GitHub Data** 
 
-> 📦 200.8 kB Used in GitHub's Storage 
+> 📦 200.6 kB Used in GitHub's Storage 
  > 
-> 🏆 104 Contributions in the Year 2026
+> 🏆 156 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
-> 📜 12 Public Repositories 
+> 📜 13 Public Repositories 
  > 
-> 🔑 12 Private Repositories 
+> 🔑 11 Private Repositories 
  > 
 📊 **This Week I Spent My Time On** 
 
@@ -47,26 +47,49 @@
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-JSON                     0 secs              █████████████████████████   100.00 % 
+Markdown                 3 hrs 28 mins       ███████████████████░░░░░░   77.68 % 
+Text                     59 mins             ██████░░░░░░░░░░░░░░░░░░░   22.32 % 
 
 🔥 Editors: 
-VS Code                  0 secs              █████████████████████████   100.00 % 
+Claude Code              4 hrs 28 mins       █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-FeeLedger                0 secs              █████████████████████████   100.00 % 
+FinalYearProj            3 hrs 59 mins       ██████████████████████░░░   88.97 % 
+C2A_gonogo               18 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.83 % 
+C1A_localmax             6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.29 % 
+A1H_health_updates       3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.22 % 
+transfer                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.59 % 
 
 💻 Operating System: 
-Linux                    0 secs              █████████████████████████   100.00 % 
+Linux                    4 hrs 28 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-No AI Coding Activity Tracked This Week
+⏱ AI Coding Time: 4 hrs 28 mins (100.0%)
+
+✍️ 163 lines written by AI, 0 lines written by hand (100.0% AI-written)
+
+🔤 2,919,515 Input Tokens, 450,056 Output Tokens
+
+💵 $18.02 Estimated AI Cost This Week
+
+🧠 1 AI Sessions, 22 AI Prompts
+
+Sonnet                   163 lines           █████████████████████████   100.00 % 
+Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🤖 AI-Driven — 100.0% of written lines came from AI
+📚 Verbose Prompter — average 1,684 characters per prompt
+🔁 Iterative Prompter — average 22 prompts per session
+🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 30/12/2026 UTC
+ Last Updated on 31/12/2026 UTC
 <!--END_SECTION:waka-->
 
 </div>
