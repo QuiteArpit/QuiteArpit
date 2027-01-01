@@ -25,15 +25,15 @@
 <div align="left">
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-132%20hrs%209%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-136%20hrs%2037%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-17%20hrs%2018%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-21%20hrs%2047%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 200.6 kB Used in GitHub's Storage 
  > 
-> 🏆 156 Contributions in the Year 2026
+> 🏆 2 Contributions in the Year 2027
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -47,49 +47,54 @@
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Markdown                 3 hrs 28 mins       ███████████████████░░░░░░   77.68 % 
-Text                     59 mins             ██████░░░░░░░░░░░░░░░░░░░   22.32 % 
+Markdown                 3 hrs 28 mins       ███████████████████░░░░░░   75.58 % 
+Text                     59 mins             █████░░░░░░░░░░░░░░░░░░░░   21.72 % 
+Git Config               7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.65 % 
+Git                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 % 
 
 🔥 Editors: 
-Claude Code              4 hrs 28 mins       █████████████████████████   100.00 % 
+Claude Code              4 hrs 28 mins       ████████████████████████░   97.29 % 
+VS Code                  5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.06 % 
+Antigravity CLI          1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.65 % 
 
 🐱‍💻 Projects: 
-FinalYearProj            3 hrs 59 mins       ██████████████████████░░░   88.97 % 
-C2A_gonogo               18 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.83 % 
-C1A_localmax             6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.29 % 
-A1H_health_updates       3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.22 % 
-transfer                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.59 % 
+FinalYearProj            3 hrs 59 mins       ██████████████████████░░░   86.56 % 
+C2A_gonogo               18 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.64 % 
+FeeLedger                7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.71 % 
+C1A_localmax             6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.23 % 
+A1H_health_updates       3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.19 % 
 
 💻 Operating System: 
-Linux                    4 hrs 28 mins       █████████████████████████   100.00 % 
+Linux                    4 hrs 36 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs 28 mins (100.0%)
+⏱ AI Coding Time: 4 hrs 36 mins (99.93%)
 
 ✍️ 163 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 2,919,515 Input Tokens, 450,056 Output Tokens
+🔤 2,923,206 Input Tokens, 451,801 Output Tokens
 
-💵 $18.02 Estimated AI Cost This Week
+💵 $18.04 Estimated AI Cost This Week
 
-🧠 1 AI Sessions, 22 AI Prompts
+🧠 2 AI Sessions, 25 AI Prompts
 
 Sonnet                   163 lines           █████████████████████████   100.00 % 
 Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 1,684 characters per prompt
-🔁 Iterative Prompter — average 22 prompts per session
+📄 Detailed Prompter — average 1,498 characters per prompt
+🔁 Iterative Prompter — average 12 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 31/12/2026 UTC
+ Last Updated on 01/01/2027 UTC
 <!--END_SECTION:waka-->
 
 </div>
